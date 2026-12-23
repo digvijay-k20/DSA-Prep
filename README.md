@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/digvijay-k20/DSA-Prep/tree/master/0053-maximum-subarray) |
 | [0136-single-number](https://github.com/digvijay-k20/DSA-Prep/tree/master/0136-single-number) |
+| [0238-product-of-array-except-self](https://github.com/digvijay-k20/DSA-Prep/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/digvijay-k20/DSA-Prep/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -36,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/digvijay-k20/DSA-Prep/tree/master/0053-maximum-subarray) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/digvijay-k20/DSA-Prep/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
