@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/digvijay-k20/DSA-Prep/tree/master/0136-single-number) |
 | [0238-product-of-array-except-self](https://github.com/digvijay-k20/DSA-Prep/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/digvijay-k20/DSA-Prep/tree/master/0268-missing-number) |
+| [0485-max-consecutive-ones](https://github.com/digvijay-k20/DSA-Prep/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
